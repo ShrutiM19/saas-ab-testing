@@ -116,4 +116,4 @@ Most companies run A/B tests with vague hypotheses and wrong metrics. This tool 
 
 ---
 
-*Shruti M. | [GitHub](https://github.com/shruti154)*
+*Shruti M. | [GitHub](https://github.com/ShrutiM19)*
